@@ -1,4 +1,3 @@
-<img width="1086" height="1448" alt="ChatGPT Image May 16, 2026, 03_16_41 PM" src="https://github.com/user-attachments/assets/95aa4b67-549b-4673-9634-7d26a6eb0298" />
 <h1 align="center">Hi, I'm Aditya Bandal 👋</h1>
 
 <h3 align="center">MS Data Science | Data Analytics, Machine Learning, GenAI, and Research Data Tools</h3>
