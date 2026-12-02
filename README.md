@@ -24,7 +24,7 @@ I like work that starts with a real question. Messy data, slow manual reporting,
 </td>
 <td width="40%" align="center">
 
-<img src="./assets/workspace.png" alt="workspace" width="100%"/>
+<img width="1600" height="1200" alt="workspace" src="https://github.com/user-attachments/assets/99d793f7-2712-4180-9ebf-df09ee7cfa48" />
 
 </td>
 </tr>
